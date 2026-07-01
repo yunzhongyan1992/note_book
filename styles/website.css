@@ -1,0 +1,17 @@
+/*jrglinux, add 2021.11.03, for test use*/
+body, html {
+    font-family: "Microsoft YaHei", sans-serif;
+    /* font-size: 16px; 设置字体大小 */
+}
+
+
+/* 设置所有段落的首行缩进 */
+p {
+    text-indent: 2em; /* 2个字符宽度的缩进 */
+    /* text-align: justify; 文本两端对齐 */
+}
+
+img {
+  display: block !important;
+  margin: 0 auto !important;
+}
